@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CEYORA Education Online School - Online education for Grades 6 to 11 in Sri Lanka.">
+  <meta name="theme-color" content="#071a38">
+  <title>CEYORA Education Online School</title>
+  <style>
+    :root{--navy:#071a38;--navy2:#102b55;--gold:#f4b927;--gold2:#ffd76a;--white:#fff;--muted:#cbd5e1}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,"Noto Sans Sinhala",sans-serif;background:#f7f8fb;color:#13213a;line-height:1.6}
+    a{text-decoration:none;color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+    header{background:rgba(5,20,45,.97);color:white;position:sticky;top:0;z-index:10;border-bottom:1px solid #b88a2b}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:1px;color:var(--gold2);font-size:1.08rem}.brand small{display:block;color:#fff;font-size:.68rem;letter-spacing:2px;font-weight:500}
+    nav{display:flex;gap:22px;align-items:center;font-size:.92rem}nav a:hover{color:var(--gold2)}.menu{display:none;background:none;border:1px solid #718096;color:white;border-radius:8px;padding:8px 12px;font-size:1.1rem}
+    .hero{background:radial-gradient(circle at 80% 20%,#1a3b70 0,#0b2348 36%,#06152e 75%);color:white;padding:86px 0 78px;overflow:hidden;position:relative}
+    .hero:after{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0c 1px,transparent 1px),linear-gradient(90deg,#ffffff0c 1px,transparent 1px);background-size:42px 42px;pointer-events:none}
+    .hero-inner{position:relative;z-index:1;max-width:780px}.eyebrow{color:var(--gold2);font-weight:700;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(2.3rem,6vw,4.6rem);line-height:1.12;margin:14px 0;color:var(--gold2)}.hero h1 span{color:#fff;display:block;font-size:.56em;margin-top:12px}.hero p{font-size:1.12rem;color:#e4eaf4;max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:12px 22px;border-radius:8px;font-weight:700;border:1px solid var(--gold);background:var(--gold);color:#10213e}.btn.outline{background:transparent;color:white;border-color:#d9b65b}.btn:hover{transform:translateY(-2px)}
+    section{padding:68px 0}.section-title{text-align:center;margin:0 auto 34px;max-width:720px}.section-title h2{font-size:clamp(1.8rem,4vw,2.6rem);color:var(--navy);margin:0 0 8px}.section-title p{color:#617087;margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #e4e8ef;border-radius:15px;padding:24px;box-shadow:0 8px 24px #102b550b}.card h3{color:var(--navy);margin:8px 0}.icon{width:46px;height:46px;border-radius:12px;background:#fff3cf;color:#875b00;display:grid;place-items:center;font-size:1.35rem}
+    .grades{background:#eef2f8}.grade{border-left:4px solid var(--gold);padding:18px;background:white;border-radius:10px;font-weight:700;color:var(--navy)}
+    .feature{background:var(--navy);color:white}.feature .section-title h2{color:white}.feature .section-title p{color:#cbd5e1}.feature .card{background:#102b55;border-color:#315078;color:#eaf0fa}.feature .card h3{color:var(--gold2)}
+    .teacher-note{text-align:center;background:#fff9e8;border:1px solid #f0d58a;border-radius:14px;padding:22px;color:#57431b}
+    .contact{background:linear-gradient(135deg,#071a38,#153765);color:white}.contact .section-title h2{color:white}.contact .section-title p{color:#d5deeb}.contact-box{max-width:720px;margin:auto;text-align:center;background:#ffffff0d;border:1px solid #ffffff25;border-radius:16px;padding:28px}.contact-box strong{color:var(--gold2)}
+    footer{background:#041126;color:#cbd5e1;text-align:center;padding:24px 12px;font-size:.9rem}footer strong{color:var(--gold2)}
+    @media(max-width:760px){.menu{display:block}nav{display:none;position:absolute;top:76px;left:0;right:0;background:#071a38;padding:18px 4%;flex-direction:column;align-items:flex-start;border-bottom:1px solid #b88a2b}nav.open{display:flex}.grid{grid-template-columns:1fr}.hero{padding:66px 0}.nav{min-height:68px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">CEYORA <small>EDUCATION ONLINE SCHOOL</small></a>
+    <button class="menu" aria-label="Open navigation" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+    <nav>
+      <a href="#home">මුල් පිටුව</a><a href="#about">අප ගැන</a><a href="#courses">පාඨමාලා</a><a href="#teachers">ගුරුවරු</a><a href="#contact">සම්බන්ධ වන්න</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-inner">
+      <div class="eyebrow">Powered by CDI Group &amp; SS Academy</div>
+      <h1>CEYORA <span>EDUCATION ONLINE SCHOOL</span></h1>
+      <p>6 සිට 11 ශ්‍රේණිය දක්වා සිසුන්ට ගුණාත්මක අධ්‍යාපනයක් — නිවසේ සිටම Online පන්ති සමඟ ඔබේ අධ්‍යාපන ගමන ශක්තිමත් කරගන්න.</p>
+      <div class="actions">
+        <a class="btn" href="#courses">පාඨමාලා බලන්න</a>
+        <a class="btn outline" href="#contact">දැන් විමසන්න</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-title"><h2>CEYORA ගැන</h2><p>අධ්‍යාපනයට නව මඟක්. දැනුම, මඟපෙන්වීම සහ තාක්ෂණය එකම තැනක.</p></div>
+      <div class="grid">
+        <article class="card"><div class="icon">🎓</div><h3>ගුණාත්මක අධ්‍යාපනය</h3><p>ශ්‍රේණි මට්ටමට ගැළපෙන ඉගෙනුම් අත්දැකීමක් ලබාදීම අපගේ අරමුණයි.</p></article>
+        <article class="card"><div class="icon">💻</div><h3>Online Learning</h3><p>Online පන්ති හරහා ඕනෑම ස්ථානයක සිට ඉගෙනීමට පහසුකම් සැලසීම.</p></article>
+        <article class="card"><div class="icon">📚</div><h3>අඛණ්ඩ මඟපෙන්වීම</h3><p>විෂය දැනුම සහ විභාග සූදානම සඳහා ක්‍රමානුකූල සහාය.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="grades" id="courses">
+    <div class="wrap">
+      <div class="section-title"><h2>අපගේ පන්ති</h2><p>6–11 ශ්‍රේණි සඳහා Online අධ්‍යාපන වැඩසටහන්.</p></div>
+      <div class="grid">
+        <div class="grade">ශ්‍රේණිය 6</div><div class="grade">ශ්‍රේණිය 7</div><div class="grade">ශ්‍රේණිය 8</div>
+        <div class="grade">ශ්‍රේණිය 9</div><div class="grade">ශ්‍රේණිය 10</div><div class="grade">ශ්‍රේණිය 11</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature" id="ol2027">
+    <div class="wrap">
+      <div class="section-title"><h2>G.C.E. O/L 2027</h2><p>විභාගය ඉලක්ක කරගත් විශේෂ Online පන්ති සහ ක්‍රමානුකූල පුනරීක්ෂණ.</p></div>
+      <div class="grid">
+        <article class="card"><h3>විෂය දැනුම</h3><p>විෂය කරුණු පැහැදිලිව සහ පියවරෙන් පියවර ඉගෙනීම.</p></article>
+        <article class="card"><h3>විභාග පුහුණුව</h3><p>ප්‍රශ්න පත්‍ර සහ පුනරීක්ෂණ මඟින් සූදානම් වීම.</p></article>
+        <article class="card"><h3>Online සහාය</h3><p>පන්ති තොරතුරු සහ ඉගෙනුම් යාවත්කාලීන කිරීම් ලබාගැනීම.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="teachers">
+    <div class="wrap">
+      <div class="section-title"><h2>අපගේ ගුරු මණ්ඩලය</h2><p>විෂය ප්‍රවීණයන්ගේ මඟපෙන්වීම යටතේ ඉගෙනුම ලබන්න.</p></div>
+      <div class="teacher-note">ගුරුවරුන්ගේ නිල ඡායාරූප, නම්, සුදුසුකම් සහ විෂය තොරතුරු තහවුරු කර මෙම කොටසට එක් කරනු ලැබේ.</div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="section-title"><h2>අප හා සම්බන්ධ වන්න</h2><p>පන්ති සහ ලියාපදිංචිය පිළිබඳ වැඩි විස්තර සඳහා අප අමතන්න.</p></div>
+      <div class="contact-box">
+        <p>දුරකථන: <strong>025 7500 190</strong></p>
+        <p>WhatsApp: <strong>077 9500 190</strong></p>
+        <p>Website: <strong>ceyoraeducation.lk</strong></p>
+        <a class="btn" href="https://wa.me/94779500190" target="_blank" rel="noopener">WhatsApp හරහා විමසන්න</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><strong>CEYORA EDUCATION ONLINE SCHOOL</strong><br>Powered by CDI Group &amp; SS Academy<br>© <span id="year"></span> CEYORA. All rights reserved.</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
